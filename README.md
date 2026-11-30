@@ -1,6 +1,14 @@
 # Manim Math
 
-Render mathematical proofs as English-language animations with quiet original piano music. The command-line workflow runs locally and uses no API key. It includes a runnable example proving that the null space of a real matrix is the orthogonal complement of its row space.
+**Manim Math is a simple Codex skill that uses Manim and LaTeX to turn a math problem or proof into a short animation.** Give `$manim-math` a problem or theorem. It shows why each key step is useful, then animates the corresponding equations and deductions.
+
+- **Manim** draws the diagrams, animates the steps, and renders the video.
+- **LaTeX** typesets the formulas that appear in the animation.
+- **The Codex skill** guides the workflow from checking the proof and planning the visuals to rendering and delivering the animation.
+
+The default deliverables are an English-language MP4 with quiet piano music, a runnable Python scene, and a written proof. The included example shows why the null space of a real matrix is the orthogonal complement of its row space.
+
+To use the skill in Codex, open the cloned repository as a workspace and invoke `$manim-math`. You can also render the example directly from the command line. The rendering workflow runs locally and requires no API key.
 
 ## 1. Clone and set up the environment
 
@@ -48,6 +56,6 @@ The [written proof](examples/nullspace-proof.md) explains the same argument with
 3. Run the preview command with your scene's file and class. Inspect the key intermediate frames and the conclusion.
 4. Run the final command with your scene and destination. Deliver the MP4, the Python scene and the written proof.
 
-The repository includes a Codex skill at `.agents/skills/manim-math/SKILL.md`. Open the cloned repository as a Codex workspace and invoke `$manim-math` with a problem or theorem. The CLI commands work independently of Codex.
+The workflow instructions are in [SKILL.md](.agents/skills/manim-math/SKILL.md).
 
 The reference render was tested on Apple Silicon macOS. Linux and Windows setup instructions are provided for portability and have not been exercised in this repository.
