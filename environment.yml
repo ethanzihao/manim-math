@@ -1,0 +1,9 @@
+name: manim-math
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - manim=0.22.1
+  - ffmpeg
+  - numpy
